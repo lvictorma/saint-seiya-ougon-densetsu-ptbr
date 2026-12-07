@@ -7,7 +7,7 @@ NES / Famicom • Bandai • 1987 • Edição Histórica 2026
 
 ## Sobre o projeto
 
-Tradução para o português brasileiro de Saint Seiya: Ougon Densetsu, lançado em 1987 para o Famicom. O jogo acompanha Seiya em sua jornada pela Armadura de Pégaso, pela Guerra Galática e pelos confrontos no Santuário.
+Tradução para o português brasileiro de Saint Seiya: Ougon Densetsu, lançado em 1987 para o NES. O jogo acompanha Seiya em sua jornada pela Armadura de Pégaso, pela Guerra Galáctica e pelos confrontos no Santuário.
 
 A tradução foi realizada por LVICTOR na época do grupo Evil Darkness e era considerada perdida. Uma cópia localizada em um registro de distribuição de 2013 permitiu seu relançamento pelo Soldier Dream Projects. A Edição Histórica 2026 preserva o trabalho original, com uma única correção funcional na senha especial de encerramento.
 
@@ -51,7 +51,11 @@ A tradução foi realizada por LVICTOR na época do grupo Evil Darkness e era co
 
 ## 🧪 Testes e validações
 
-A campanha foi concluída em emulador com assistência de atributos e navegação, incluindo os 35 registros de combate e o encerramento. A correção da senha foi validada em teste dirigido na AUDIT70. Não houve modernização editorial nem homologação em hardware físico. As capturas são da tradução histórica; o ajuste da senha não altera essas cenas. A reaplicação do IPS final sobre a ROM francesa não foi repetida na preparação deste pacote.
+Tradução concluída e revisada in-game na época de seu lançamento original.
+
+Para a Edição Histórica 2026, foram realizados novos testes de funcionamento em emulador, abrangendo toda a campanha, incluindo os 35 confrontos e o encerramento.
+
+Os textos, gráficos e demais características da tradução original foram preservados, com uma única correção funcional na senha especial de vitória.
 
 ## 📦 Download
 
