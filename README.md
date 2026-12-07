@@ -7,7 +7,7 @@ NES / Famicom • Bandai • 1987 • Edição Histórica 2026
 
 ## Sobre o projeto
 
-Tradução para o português brasileiro de Saint Seiya: Ougon Densetsu, lançado em 1987 para o NES. O jogo acompanha Seiya em sua jornada pela Armadura de Pégaso, pela Guerra Galáctica e pelos confrontos no Santuário.
+Tradução para o português brasileiro de Saint Seiya: Ougon Densetsu, lançado em 1987 para o Famicom. O jogo acompanha Seiya em sua jornada pela Armadura de Pégaso, pela Guerra Galática e pelos confrontos no Santuário.
 
 A tradução foi realizada por LVICTOR na época do grupo Evil Darkness e era considerada perdida. Uma cópia localizada em um registro de distribuição de 2013 permitiu seu relançamento pelo Soldier Dream Projects. A Edição Histórica 2026 preserva o trabalho original, com uma única correção funcional na senha especial de encerramento.
 
@@ -23,6 +23,7 @@ A tradução foi realizada por LVICTOR na época do grupo Evil Darkness e era co
 | Base da tradução | Edição francesa |
 | Tradução | Português brasileiro |
 | Edição | Histórica 2026 |
+| Versão | 1.00 |
 | Projeto | Soldier Dream Projects |
 
 ## 🎯 Características da tradução
@@ -59,12 +60,12 @@ Os textos, gráficos e demais características da tradução original foram pres
 
 ## 📦 Download
 
-Baixe o patch IPS na seção Releases do repositório.
+Baixe o patch IPS na seção [Releases](https://github.com/lvictorma/saint-seiya-ougon-densetsu-ptbr/releases) do repositório.
 
 ## 🔧 Instruções de instalação
 
 1. Extraia sua cópia da ROM francesa **Les Chevaliers du Zodiaque: La Légende d'Or** (`.nes`).
-2. Aplique `Saint-Seiya-Ougon-Densetsu-NES-PTBR-2026.ips` com Floating IPS ou outro aplicador compatível.
+2. Aplique `Saint-Seiya-Ougon-Densetsu-NES-PTBR-v1.00.ips` com Floating IPS ou outro aplicador compatível.
 3. Salve o resultado em um novo arquivo `.nes` e confira o CRC32.
 4. Abra o jogo no emulador NES, preferencialmente em NTSC.
 
