@@ -64,10 +64,6 @@ Para a Edição Histórica 2026, foram realizados novos testes de funcionamento 
 
 Os textos, gráficos e demais características da tradução original foram preservados, com uma única correção funcional na senha especial de vitória.
 
-## 📦 Download
-
-Baixe o patch IPS na seção [Releases](https://github.com/lvictorma/saint-seiya-ougon-densetsu-ptbr/releases) do repositório.
-
 ## 🔧 Instruções de instalação
 
 1. Extraia sua cópia da ROM francesa **Les Chevaliers du Zodiaque: La Légende d'Or** (`.nes`).
@@ -92,7 +88,11 @@ Não aplique o patch sobre a ROM japonesa ou sobre uma ROM já traduzida. Nenhum
 
 ## 🌐 Links oficiais
 
-[Soldier Dream Projects](https://lvictorma.github.io/) • [GitHub](https://github.com/lvictorma)
+- [Soldier Dream Projects — Portal oficial](https://lvictorma.github.io/)
+- [Soldier Dream Projects — GitHub](https://github.com/lvictorma)
+- [Saint Seiya: Ougon Densetsu Kanketsu Hen — NES](https://github.com/lvictorma/saint-seiya-ougon-densetsu-kanketsu-hen-ptbr)
+- [Saint Seiya: Saint Paradise — Game Boy](https://github.com/lvictorma/saint-seiya-paradise-ptbr)
+- [Saint Seiya: Ougon Densetsu Hen — Perfect Edition (WonderSwan Color)](https://github.com/lvictorma/saint-seiya-perfect-edition-ptbr)
 
 ## 📌 Aviso legal
 
@@ -100,5 +100,6 @@ Projeto independente de fãs. Os direitos sobre a obra e o jogo pertencem aos re
 
 ---
 
-**SOLDIER DREAM PROJECTS**  
-Inovação e Nostalgia
+**[SOLDIER DREAM PROJECTS](https://lvictorma.github.io/)**  
+Inovação e Nostalgia  
+DEV • RETRO • WEB
