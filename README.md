@@ -3,7 +3,7 @@
 **Os Cavaleiros do Zodíaco: A Lenda Dourada**  
 NES / Famicom • Bandai • 1987 • Edição Histórica 2026
 
-![Tela inicial](screenshots/01-titulo.png)
+<img src="screenshots/01-titulo.png" width="600" alt="Tela inicial">
 
 ## ⬇️ Downloads
 
@@ -85,6 +85,7 @@ Não aplique o patch sobre a ROM japonesa ou sobre uma ROM já traduzida. Nenhum
 | LVICTOR | Tradução original e direção do relançamento |
 | Evil Darkness | Grupo original de tradução |
 | Soldier Dream Projects | Recuperação e relançamento |
+| ChatGPT (OpenAI) | Assistência técnica na recuperação, correção funcional e testes do relançamento |
 
 ## 🌐 Links oficiais
 
