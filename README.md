@@ -5,6 +5,12 @@ NES / Famicom • Bandai • 1987 • Edição Histórica 2026
 
 ![Tela inicial](screenshots/01-titulo.png)
 
+## ⬇️ Downloads
+
+[![Baixar tradução v1.00](https://img.shields.io/badge/Baixar_tradu%C3%A7%C3%A3o-v1.00-238636?style=for-the-badge)](https://github.com/lvictorma/saint-seiya-ougon-densetsu-ptbr/releases/download/v1.00/Saint-Seiya-Ougon-Densetsu-NES-PTBR-v1.00.zip)
+
+**[Página da release v1.00](https://github.com/lvictorma/saint-seiya-ougon-densetsu-ptbr/releases/tag/v1.00)** · [Todas as versões](https://github.com/lvictorma/saint-seiya-ougon-densetsu-ptbr/releases)
+
 ## Sobre o projeto
 
 Tradução para o português brasileiro de Saint Seiya: Ougon Densetsu, lançado em 1987 para o NES. O jogo acompanha Seiya em sua jornada pela Armadura de Pégaso, pela Guerra Galática e pelos confrontos no Santuário.
